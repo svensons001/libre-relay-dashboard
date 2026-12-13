@@ -1,0 +1,6 @@
+.env
+*.env
+!*.env.example
+www/status.json
+__pycache__/
+*.py[cod]

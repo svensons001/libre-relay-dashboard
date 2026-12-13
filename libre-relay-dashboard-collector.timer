@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh Libre Relay dashboard status each minute
+
+[Timer]
+OnBootSec=20s
+OnUnitActiveSec=60s
+AccuracySec=5s
+Unit=libre-relay-dashboard-collector.service
+
+[Install]
+WantedBy=timers.target

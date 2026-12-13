@@ -1,0 +1,10 @@
+[Unit]
+Description=Read-only Libre Relay dashboard status collection
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+UMask=0022
+EnvironmentFile=%h/.config/libre-relay-dashboard/collector.env
+ExecStart=/usr/bin/python3 %h/libre-relay-dashboard/collect.py
