@@ -6,7 +6,7 @@ Stratum pool metrics.
 ## License and attribution
 
 Copyright (c) 2026 Sven Hotzkow. The dashboard frontend, collector, Compose
-file, and service/timer examples in this repository are licensed under the PolyForm Noncommercial License 1.0.0 in
+MIT License - Copyright (c) 2026 Sven Hotzkow
 `LICENSE`.
 
 ## Run the dashboard container
